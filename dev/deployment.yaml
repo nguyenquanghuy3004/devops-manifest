@@ -16,7 +16,7 @@ spec:
         - name: harbor-pull
       containers:
         - name: web
-          image: artifacts.dth.com.vn/lab/hello:v1
+          image: artifacts.dth.com.vn/lab/hello:v2
           ports:
             - containerPort: 8080
           readinessProbe:
