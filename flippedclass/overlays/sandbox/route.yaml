@@ -1,0 +1,14 @@
+apiVersion: route.openshift.io/v1
+kind: Route
+metadata:
+  name: flippedclass
+spec:
+  host: flippedclass-nguyenhuydev-dev.apps.rm3.7wse.p1.openshiftapps.com
+  to:
+    kind: Service
+    name: flippedclass
+  port:
+    targetPort: http
+  tls:
+    termination: edge
+    insecureEdgeTerminationPolicy: Redirect

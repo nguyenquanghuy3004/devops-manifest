@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: flippedclass-config
+data:
+  SPRING_DATASOURCE_URL: "jdbc:sqlserver://mssql:1433;databaseName=FlippedClass_New;encrypt=true;trustServerCertificate=true;sendStringParametersAsUnicode=true"
+  FLIPPEDCLASS_APP_BASEURL: "https://flippedclass-nguyenhuydev-dev.apps.rm3.7wse.p1.openshiftapps.com"
